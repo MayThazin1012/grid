@@ -1,0 +1,119 @@
+.grid-se {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+  grid-auto-rows: 200px;
+  grid-template-columns: repeat(4, 200px);
+  gap: 10px;
+
+  grid-template-areas:
+    "box1 box2 box2 box3"
+    "box1 box4 box5 box5";
+}
+
+.box {
+  background-color: #daaf60;
+
+  width: auto;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.grid-se {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+
+  grid-auto-rows: 200px;
+  grid-template-columns: repeat(4, 200px);
+  gap: 10px;
+
+  grid-template-areas:
+    "box1 box2 box2 box3"
+    "box1 box4 box5 box5";
+}
+
+.box {
+  background-color: #daaf60;
+  /* remove fixed width so the grid column width controls sizing */
+  width: auto;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* ...existing code... */
+.grid-se {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+  /* let rows be 200px tall and define 4 columns to match the template areas */
+  grid-auto-rows: 200px;
+  grid-template-columns: repeat(4, 200px);
+  gap: 10px;
+
+  grid-template-areas:
+    "box1 box2 box2 box3"
+    "box1 box4 box5 box5";
+}
+
+.box {
+  background-color: #daaf60;
+  /* remove fixed width so the grid column width controls sizing */
+  width: auto;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* ...existing code... */
+/* ...existing code... */
+.grid-se {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  display: grid;
+
+  grid-auto-rows: 200px;
+  grid-template-columns: repeat(4, 200px);
+  gap: 10px;
+
+  grid-template-areas:
+    "box1 box2 box2 box3"
+    "box1 box4 box5 box5";
+}
+
+.box {
+  background-color: #daaf60;
+
+  width: auto;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
